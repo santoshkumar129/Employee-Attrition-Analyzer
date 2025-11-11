@@ -1,7 +1,7 @@
 
 # Employee Attrition Analyzer
 
-** Open Ended Lab**
+**Open Ended Lab**
 **Submitted by:** Santosh Kumar
 **Roll No:** 22F-BSAI-63
 **Course:** Artificial Intelligence Lab
